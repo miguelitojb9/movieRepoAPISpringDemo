@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PlatziPlayApplication<platzi-play>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.platzi.platzi_play.PlatziPlayApplication",
+            "projectName": "platzi-play",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}

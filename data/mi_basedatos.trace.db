@@ -1,0 +1,20 @@
+2025-08-19 03:56:41.167749+02:00 jdbc[34]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "[*]a INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') "; se esperaba "ALTER, ANALYZE"
+Syntax error in SQL statement "[*]a INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') "; expected "ALTER, ANALYZE"; SQL statement:
+a INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D')  [42001-232]
+2025-08-19 03:56:45.644626+02:00 jdbc[35]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Tabla "PLATZI_PLAY_PELICULAS" no encontrada
+Table "PLATZI_PLAY_PELICULAS" not found; SQL statement:
+INSERT INTO platzi_play_peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') ON CONFLICT (titulo) DO NOTHING [42102-232]
+2025-08-19 03:57:18.907057+02:00 jdbc[36]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"
+Syntax error in SQL statement "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"; SQL statement:
+INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') ON CONFLICT (titulo) DO NOTHING [42000-232]
+2025-08-19 04:00:08.794636+02:00 jdbc[41]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"
+Syntax error in SQL statement "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"; SQL statement:
+INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') ON CONFLICT (titulo) DO NOTHING [42000-232]
+2025-08-19 04:01:00.224179+02:00 jdbc[42]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"
+Syntax error in SQL statement "INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') [*]ON CONFLICT (titulo) DO NOTHING"; SQL statement:
+INSERT INTO peliculas (titulo, duracion, genero, clasificacion, fecha_estreno, estado) VALUES ('Shrek', 90, 'ANIMADA', NULL, '2024-06-01', 'D') ON CONFLICT (titulo) DO NOTHING [42000-232]
